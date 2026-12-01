@@ -1,11 +1,29 @@
 ---
-title: "arodriguez6723.github.io"
+title: "Arturo's Site"
+about:
+  template: jolla
+  image: BullRiding.png
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:arodriguez6723@gmail.com
+    - icon: github
+      text: Github
+      href: https://github.com/Arodriguez6723
+    
 ---
 
-This is a Quarto website.
+## Skills
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+- Machine Learning and Predictive Modeling
+- Numerical Analysis and Computational Methods
+- Data Analysis and Visualization in R and Python
+- Statistical modeling and Regression Analysis
+- Reproducible reporting with Quarto and Github
 
-```{r}
-1 + 1
-```
+## Education
+
+- B.S. in Mathematics , University of Colorado at Denver (May 2027)
+- Undergraduate Certificate in Data Science
+- Minor: Economics
+- Coursework: Applied Regression Analysis, Machine Learning Methods, Numerical Analysis

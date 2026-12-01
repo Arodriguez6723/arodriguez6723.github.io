@@ -8,13 +8,13 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: hobbies.qmd
+        text: Hobbies
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - vapor
     css: styles.css
     toc: true
 
